@@ -1,15 +1,10 @@
-> _**NOTE:**_ The AKS engineering team is working through enhanced drain-on-freeze logic and developing functionality
->  that replicats what Mechanic aims to offer.
->
-> As of **June, 2026**, this functionality is in public preview. If you opt in to the preview for this feature, 
-> it's recommended to remove mechanic from AKS clusters using the built-in scheduled event
-> handling to prevent conflicting operations and potential disruption.
->
-> More information on the AKS platform work and tracking can be found at [#3463 - [Feature] Pod Eviction on Freeze and Reboot](https://github.com/Azure/AKS/issues/3463)
-
 # Mechanic
 
-[![Go Report Card](https://goreportcard.com/badge/github.com/amargherio/mechanic)](https://goreportcard.com/report/github.com/amargherio/mechanic)
+
+> As of **December, 2026**, the [Pod Eviction on Freeze and Reboot](https://learn.microsoft.com/en-us/azure/aks/node-auto-drain-evict-on-freeze) feature has hit GA status. This is the
+> recommended platform component for handling node cordon and drain prior to and during Azure platform maintenance
+> events. This project is now archived and will receive no further security updates or feature additions.
+
 ![License](https://img.shields.io/github/license/amargherio/mechanic)
 ![Go version](https://img.shields.io/github/go-mod/go-version/amargherio/mechanic)
 
